@@ -1,22 +1,62 @@
 {
   "expo": {
-    "name": "de-app-new",
-    "slug": "de-app-new",
-    "version": "1.0.0",
+    "name": "STOU Learn",
+    "slug": "stou-learn",
+    "version": "1.0.17",
     "orientation": "portrait",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
     "icon": "./assets/images/icon.png",
-    "scheme": "deappnew",
+    "scheme": "de-app",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.stoulearn.deapp",
+      "infoPlist": {
+        "CFBundleURLTypes": [
+          {
+            "CFBundleURLSchemes": [
+              "com.googleusercontent.apps.9322302510-sec77u832j89brkgkeq688gnfapkaaat"
+            ]
+          },
+          {
+            "CFBundleURLSchemes": [
+              "com.googleusercontent.apps.9322302510-sec77u832j89brkgkeq688gnfapkaaat"
+            ]
+          }
+        ],
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSUserTrackingUsageDescription": "แอปนี้อาจใช้ข้อมูลบางอย่างเพื่อปรับปรุงประสบการณ์การเรียนรู้ และแสดงเนื้อหาจากแหล่งภายนอกที่เกี่ยวข้องกับหลักสูตร.",
+        "usesAppleSignIn": true,
+        "CFBundleAllowMixedLocalizations": true
+      }
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "package": "com.stoulearn.deapp",
+      "targetSdkVersion": 35,
+      "compileSdkVersion": 35,
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ],
+      "blockedPermissions": [
+        "android.permission.ACCESS_ADSERVICES_AD_ID",
+        "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+        "android.permission.ACCESS_ADSERVICES_CUSTOM_AUDIENCE",
+        "android.permission.ACCESS_ADSERVICES_TOPICS",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.RECORD_AUDIO",
+        "com.google.android.gms.permission.AD_ID"
+      ]
     },
     "web": {
       "bundler": "metro",
@@ -31,12 +71,42 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 200,
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff"
+          "backgroundColor": "#036c45"
         }
-      ]
+      ],
+      "expo-secure-store",
+      "expo-font",
+      [
+        "@react-native-google-signin/google-signin",
+        {
+          "iosUrlScheme": "com.googleusercontent.apps.520455225659-0k32a6lju0fjg8hh8nj7g2j5j7vj8kqt"
+        }
+      ],
+      [
+        "expo-tracking-transparency",
+        {
+          "userTrackingPermission": "แอปนี้อาจใช้ข้อมูลบางอย่างเพื่อปรับปรุงประสบการณ์การเรียนรู้ และแสดงเนื้อหาจากแหล่งภายนอกที่เกี่ยวข้องกับหลักสูตร."
+        }
+      ],
+      "expo-apple-authentication"
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "extra": {
+      "API_URL": "https://vcbooking.stou.ac.th/api",
+      "M_API": "https://virtualclassroom.stou.ac.th/wp-json/masteriyo/v1",
+      "Jwt_Token": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJib29raW5nLWZyb250ZW5kIiwiZXhwIjoyMDQ4ODExMzg1fQ.ecuI8Bpn3JII1zJYNlQluu0fz10iQJ5AmtcvZIX_SNY",
+      "Basic_Username": "key_bc39e0c2b9eb6be48cc04b017c5e0284",
+      "Basic_Password": "secret_8e74cedb6db22d910f1aadb4b7b499d68bfb2a8f15d40159e6204ec66c872a46",
+      "googleWebClientId": "9322302510-jkdl2b1ejo5g8gun34cj7nr3m1etns9u.apps.googleusercontent.com",
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "8330533c-ebda-43a1-a804-e65047d974c4"
+      }
+    },
+  "owner": "pollawatstp"
   }
 }

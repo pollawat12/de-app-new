@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1741175768911" clover="3.2.0">
+  <project timestamp="1741175768911" name="All files">
+    <metrics statements="72" coveredstatements="72" conditionals="25" coveredconditionals="19" methods="7" coveredmethods="7" elements="104" coveredelements="98" complexity="0" loc="72" ncloc="72" packages="1" files="1" classes="1"/>
+    <file name="authService.ts" path="/Users/mew/de-app/app/api/authService.ts">
+      <metrics statements="72" coveredstatements="72" conditionals="25" coveredconditionals="19" methods="7" coveredmethods="7"/>
+      <line num="4" count="1" type="cond" truecount="1" falsecount="1"/>
+      <line num="40" count="1" type="stmt"/>
+      <line num="44" count="6" type="stmt"/>
+      <line num="46" count="6" type="cond" truecount="4" falsecount="0"/>
+      <line num="47" count="1" type="stmt"/>
+      <line num="54" count="5" type="stmt"/>
+      <line num="57" count="5" type="stmt"/>
+      <line num="62" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="63" count="1" type="stmt"/>
+      <line num="64" count="1" type="stmt"/>
+      <line num="66" count="4" type="stmt"/>
+      <line num="67" count="4" type="stmt"/>
+      <line num="70" count="5" type="stmt"/>
+      <line num="73" count="5" type="stmt"/>
+      <line num="80" count="4" type="stmt"/>
+      <line num="83" count="4" type="stmt"/>
+      <line num="84" count="4" type="cond" truecount="1" falsecount="1"/>
+      <line num="86" count="1" type="stmt"/>
+      <line num="87" count="1" type="stmt"/>
+      <line num="90" count="3" type="cond" truecount="2" falsecount="0"/>
+      <line num="91" count="1" type="cond" truecount="2" falsecount="1"/>
+      <line num="95" count="2" type="stmt"/>
+      <line num="96" count="2" type="stmt"/>
+      <line num="97" count="2" type="stmt"/>
+      <line num="99" count="2" type="stmt"/>
+      <line num="105" count="3" type="stmt"/>
+      <line num="106" count="3" type="stmt"/>
+      <line num="117" count="1" type="stmt"/>
+      <line num="118" count="2" type="stmt"/>
+      <line num="120" count="2" type="stmt"/>
+      <line num="121" count="1" type="stmt"/>
+      <line num="122" count="1" type="stmt"/>
+      <line num="124" count="1" type="stmt"/>
+      <line num="126" count="1" type="stmt"/>
+      <line num="127" count="1" type="stmt"/>
+      <line num="138" count="1" type="stmt"/>
+      <line num="139" count="3" type="stmt"/>
+      <line num="140" count="3" type="stmt"/>
+      <line num="141" count="2" type="stmt"/>
+      <line num="143" count="1" type="stmt"/>
+      <line num="151" count="1" type="stmt"/>
+      <line num="152" count="4" type="stmt"/>
+      <line num="153" count="4" type="stmt"/>
+      <line num="154" count="3" type="stmt"/>
+      <line num="156" count="1" type="stmt"/>
+      <line num="157" count="1" type="stmt"/>
+      <line num="165" count="1" type="stmt"/>
+      <line num="166" count="3" type="stmt"/>
+      <line num="167" count="3" type="stmt"/>
+      <line num="168" count="3" type="cond" truecount="2" falsecount="0"/>
+      <line num="170" count="2" type="stmt"/>
+      <line num="172" count="1" type="stmt"/>
+      <line num="173" count="1" type="stmt"/>
+      <line num="181" count="1" type="stmt"/>
+      <line num="182" count="7" type="stmt"/>
+      <line num="183" count="7" type="stmt"/>
+      <line num="185" count="1" type="stmt"/>
+      <line num="186" count="1" type="stmt"/>
+      <line num="194" count="1" type="stmt"/>
+      <line num="195" count="4" type="stmt"/>
+      <line num="196" count="4" type="stmt"/>
+      <line num="198" count="4" type="cond" truecount="2" falsecount="0"/>
+      <line num="199" count="1" type="stmt"/>
+      <line num="202" count="3" type="stmt"/>
+      <line num="209" count="2" type="stmt"/>
+      <line num="212" count="2" type="stmt"/>
+      <line num="213" count="2" type="cond" truecount="1" falsecount="1"/>
+      <line num="215" count="1" type="stmt"/>
+      <line num="216" count="1" type="stmt"/>
+      <line num="219" count="1" type="stmt"/>
+      <line num="221" count="1" type="stmt"/>
+      <line num="222" count="1" type="stmt"/>
+    </file>
+  </project>
+</coverage>
